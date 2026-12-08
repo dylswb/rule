@@ -5,7 +5,7 @@ proxy-providers:
   Airport1:
     url: "https://7777699.xyz/api/v1/owo?OwO=ab9fe1f87b53f6ddff438e30a3addd4b"
     type: http
-    interval: 0
+    interval: 43200
     health-check:
       enable: true
       url: https://www.gstatic.com/generate_204
