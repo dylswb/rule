@@ -3,7 +3,7 @@
 # 机场订阅
 proxy-providers:
   Airport1:
-    url: "https://7777699.xyz/api/v1/owo?OwO=ab9fe1f87b53f6ddff438e30a3addd4b"
+    url: "订阅URL"
     type: http
     interval: 43200
     health-check:

@@ -31,7 +31,7 @@ rule-anchor:
   domain_text: &domain_text {type: http, interval: 86400, behavior: domain, format: text}
 
 proxy-providers:
-  HH: {<<: *P, url: "https://7777699.xyz/api/v1/owo?OwO=ab9fe1f87b53f6ddff438e30a3addd4b"}
+  HH: {<<: *P, url: "订阅URL"}
 
 proxies:
   - {name: 直连, type: direct, udp: true}
